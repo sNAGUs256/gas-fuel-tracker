@@ -1,0 +1,17 @@
+{
+  "name": "everyy-fuel-log",
+  "version": "1.0.0",
+  "description": "Google フォーム × スプレッドシート × GAS で作る燃費記録・整備通知ツール（エブリイバン DA64V）",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "logs": "clasp logs"
+  },
+  "devDependencies": {
+    "@google/clasp": "^3.0.0",
+    "@types/google-apps-script": "^1.0.83"
+  },
+  "license": "MIT"
+}

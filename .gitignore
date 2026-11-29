@@ -1,0 +1,7 @@
+node_modules/
+# clasp の認証情報（絶対に公開しない）
+.clasprc.json
+# スクリプトIDを公開したくない場合は .clasp.json も除外（.clasp.json.example を参照）
+.clasp.json
+.DS_Store
+*.zip
