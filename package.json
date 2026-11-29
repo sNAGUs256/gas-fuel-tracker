@@ -1,5 +1,5 @@
 {
-  "name": "everyy-fuel-log",
+  "name": "gas-fuel-tracker",
   "version": "1.0.0",
   "description": "Google フォーム × スプレッドシート × GAS で作る燃費記録・整備通知ツール（エブリイバン DA64V）",
   "private": true,

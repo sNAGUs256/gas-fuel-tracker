@@ -90,10 +90,10 @@ clasp login
 
 ## 2. プロジェクトを用意する
 
-このフォルダ（`everyy-fuel-log`）をPCの好きな場所に置き、ターミナルでそのフォルダに移動します。
+このフォルダ（`gas-fuel-tracker`）をPCの好きな場所に置き、ターミナルでそのフォルダに移動します。
 
 ```bash
-cd ~/everyy-fuel-log
+cd ~/gas-fuel-tracker
 ```
 
 開発用パッケージ（テスト・エディタ補完用）をインストールします（任意ですが推奨）。
@@ -236,7 +236,7 @@ clasp push
 ### 8-1. GitHub にリポジトリを作る
 
 1. https://github.com/new を開く
-2. Repository name：`everyy-fuel-log`（任意）
+2. Repository name：`gas-fuel-tracker`（任意）
 3. Public（ポートフォリオとして見せるなら Public）
 4. **「Add a README」などのチェックは全部オフ**（ローカルに既にあるため）
 5. 「Create repository」
@@ -260,7 +260,7 @@ git branch -M main
 ```
 
 ```bash
-git remote add origin https://github.com/あなたのユーザー名/everyy-fuel-log.git
+git remote add origin https://github.com/sNAGUs256/gas-fuel-tracker.git
 ```
 
 ```bash

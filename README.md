@@ -1,6 +1,6 @@
 # ⛽ 燃費記録・整備通知ツール（Google Apps Script）
 
-[![test](https://github.com/OWNER/everyy-fuel-log/actions/workflows/test.yml/badge.svg)](https://github.com/OWNER/everyy-fuel-log/actions/workflows/test.yml)
+[![test](https://github.com/sNAGUs256/gas-fuel-tracker/actions/workflows/test.yml/badge.svg)](https://github.com/sNAGUs256/gas-fuel-tracker/actions/workflows/test.yml)
 
 Google フォームで給油を記録するだけで、**燃費の自動計算・推移グラフ・整備時期のメール通知**までを行う GAS 製ツールです。
 自分の車（スズキ エブリイバン DA64V）で実運用しています。
